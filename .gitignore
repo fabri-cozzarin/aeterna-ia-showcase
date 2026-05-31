@@ -1,0 +1,13 @@
+# Nada sensible debe vivir aquí jamás. Defensivo:
+.env
+.env.*
+*.key
+*.pem
+*.db
+*.sqlite*
+secrets*
+credentials*
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db
